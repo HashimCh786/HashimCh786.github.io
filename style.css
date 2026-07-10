@@ -650,6 +650,18 @@ a:hover {
     gap: 7px;
 }
 
+.project-repo {
+    display: inline-block;
+    margin-top: 14px;
+    font-size: 0.87rem;
+    font-weight: 600;
+    color: var(--accent);
+}
+
+.project-repo:hover {
+    text-decoration: underline;
+}
+
 .tag {
     font-size: 0.74rem;
     padding: 4px 11px;
